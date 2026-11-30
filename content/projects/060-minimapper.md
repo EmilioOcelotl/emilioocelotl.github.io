@@ -19,7 +19,7 @@ Entre agosto y noviembre de 2026 la usó el laboratorio durante todo el semestre
 
 El objetivo fue acortar la distancia entre el software que opera como caja negra y los programas pequeños y personalizables: los que disminuyen las complicaciones técnicas y las curvas de aprendizaje, y dejan el foco en las decisiones creativas.
 
-Sitio: [emilioocelotl.github.io/minimapper](https://emilioocelotl.github.io/minimapper/)
+Sitio: [minimapper.ocelotl.cc](https://minimapper.ocelotl.cc/)
 
 Repositorio: [github.com/EmilioOcelotl/minimapper](https://github.com/EmilioOcelotl/minimapper)
 
@@ -32,7 +32,7 @@ From August to November 2026 the lab used it for the whole semester, and the cod
 
 The aim was to close the distance between software that operates as a black box and small, customizable programs: the ones that cut down on technical complications and learning curves, and keep the focus on creative decisions.
 
-Site: [emilioocelotl.github.io/minimapper](https://emilioocelotl.github.io/minimapper/)
+Site: [minimapper.ocelotl.cc](https://minimapper.ocelotl.cc/)
 
 Repository: [github.com/EmilioOcelotl/minimapper](https://github.com/EmilioOcelotl/minimapper)
 
