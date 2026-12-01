@@ -6,8 +6,8 @@ title.es: "MiniMapper"
 title.en: "MiniMapper"
 imgAlt.es: "MiniMapper"
 imgAlt.en: "MiniMapper"
-description.es: "Videomapping generativo en el navegador, sin instalar nada"
-description.en: "Generative videomapping in the browser, nothing to install"
+description.es: "Herramienta de videomapping que corre directo en el navegador"
+description.en: "A projection mapping tool that runs directly in the browser"
 ---
 
 ::: es
