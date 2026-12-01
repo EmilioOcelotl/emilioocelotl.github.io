@@ -21,7 +21,7 @@ export const projects = [
 
   {
     "href": "minimapper.html",
-    "imgSrc": "./img/minimapper-r.jpg",
+    "imgSrc": "./img/minimapper-tarjeta-r.jpg",
     "imgAlt": "MiniMapper",
     "title": "MiniMapper",
     "year": "2026",

@@ -1,6 +1,6 @@
 ---
 href: minimapper.html
-imgSrc: "minimapper-r.jpg"
+imgSrc: "minimapper-tarjeta-r.jpg"
 year: "2026"
 title.es: "MiniMapper"
 title.en: "MiniMapper"
