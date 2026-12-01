@@ -88,22 +88,6 @@ export const projects = [
   },
 
   {
-    "href": "piranhalab.html",
-    "imgSrc": "./img/profeticas-r.png",
-    "imgAlt": "PiranhaLab",
-    "title": "PiranhaLab",
-    "year": "2019–2026",
-    "description": "Laboratorio de arte, tecnología y cultura libre",
-    "details": {
-      "fullDescription": "<p>Laboratorio de experimentación entre arte, tecnología y educación, activo en Ciudad de México desde 2019. Co-fundado con Marianne Teixido; colabora actualmente también Dorian Sotomayor.</p><p>Produce infraestructura cultural experimental: instalaciones sonoras, herramientas de código abierto, talleres de soberanía tecnológica y archivo distribuido. Los talleres cubren live coding, síntesis sonora y documentación del territorio.</p><p>Proyecto beneficiario del Programa de Apoyo a la Docencia, Investigación y Difusión de las Artes.</p><p>Sitio: <a href='https://piranhalab.cc'>piranhalab.cc</a></p>",
-      "images": [
-        "./img/profeticas-r.png",
-        "./img/tecnologias-cotidianas.jpeg"
-      ]
-    }
-  },
-
-  {
     "href": "ciudad-monstruo.html",
     "imgSrc": "./img/ciudad-monstruo-cuadrada-r.png",
     "imgAlt": "El mapa de la Ciudad de México con los cuatro gestos de color de Ciudad Monstruo",
@@ -117,6 +101,22 @@ export const projects = [
           "src": "./img/ciudad-monstruo-sticker-r.png",
           "caption": "El sticker: el mapa con los cuatro gestos anclados en alcaldías. Mercurio en Miguel Hidalgo, letrero en Iztapalapa, sodio de Gustavo A. Madero a Milpa Alta y jardinera de Cuajimalpa a Tláhuac."
         }
+      ]
+    }
+  },
+
+  {
+    "href": "piranhalab.html",
+    "imgSrc": "./img/profeticas-r.png",
+    "imgAlt": "PiranhaLab",
+    "title": "PiranhaLab",
+    "year": "2019–2026",
+    "description": "Laboratorio de arte, tecnología y cultura libre",
+    "details": {
+      "fullDescription": "<p>Laboratorio de experimentación entre arte, tecnología y educación, activo en Ciudad de México desde 2019. Co-fundado con Marianne Teixido; colabora actualmente también Dorian Sotomayor.</p><p>Produce infraestructura cultural experimental: instalaciones sonoras, herramientas de código abierto, talleres de soberanía tecnológica y archivo distribuido. Los talleres cubren live coding, síntesis sonora y documentación del territorio.</p><p>Proyecto beneficiario del Programa de Apoyo a la Docencia, Investigación y Difusión de las Artes.</p><p>Sitio: <a href='https://piranhalab.cc'>piranhalab.cc</a></p>",
+      "images": [
+        "./img/profeticas-r.png",
+        "./img/tecnologias-cotidianas.jpeg"
       ]
     }
   },

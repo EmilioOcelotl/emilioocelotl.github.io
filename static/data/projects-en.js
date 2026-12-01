@@ -88,22 +88,6 @@ export const projects_en = [
   },
 
   {
-    "href": "piranhalab.html",
-    "imgSrc": "./img/profeticas-r.png",
-    "imgAlt": "PiranhaLab",
-    "title": "PiranhaLab",
-    "year": "2019–2026",
-    "description": "Art, technology and free culture lab",
-    "details": {
-      "fullDescription": "<p>Experimental laboratory at the intersection of art, technology, and education, active in Mexico City since 2019. Co-founded with Marianne Teixido; Dorian Sotomayor is currently a collaborator as well.</p><p>Produces experimental cultural infrastructure: sound installations, open-source tools, technological sovereignty workshops, and distributed archives. Workshops cover live coding, sound synthesis, and territory documentation.</p><p>Beneficiary of the Program for Support of Teaching, Research and Dissemination of the Arts.</p><p>Site: <a href='https://piranhalab.cc'>piranhalab.cc</a></p>",
-      "images": [
-        "./img/profeticas-r.png",
-        "./img/tecnologias-cotidianas.jpeg"
-      ]
-    }
-  },
-
-  {
     "href": "ciudad-monstruo.html",
     "imgSrc": "./img/ciudad-monstruo-cuadrada-r.png",
     "imgAlt": "The map of Mexico City with the four colored gestures of Ciudad Monstruo",
@@ -117,6 +101,22 @@ export const projects_en = [
           "src": "./img/ciudad-monstruo-sticker-r.png",
           "caption": "The sticker: the map with the four gestures anchored to boroughs. Mercurio in Miguel Hidalgo, letrero in Iztapalapa, sodio from Gustavo A. Madero to Milpa Alta and jardinera from Cuajimalpa to Tláhuac."
         }
+      ]
+    }
+  },
+
+  {
+    "href": "piranhalab.html",
+    "imgSrc": "./img/profeticas-r.png",
+    "imgAlt": "PiranhaLab",
+    "title": "PiranhaLab",
+    "year": "2019–2026",
+    "description": "Art, technology and free culture lab",
+    "details": {
+      "fullDescription": "<p>Experimental laboratory at the intersection of art, technology, and education, active in Mexico City since 2019. Co-founded with Marianne Teixido; Dorian Sotomayor is currently a collaborator as well.</p><p>Produces experimental cultural infrastructure: sound installations, open-source tools, technological sovereignty workshops, and distributed archives. Workshops cover live coding, sound synthesis, and territory documentation.</p><p>Beneficiary of the Program for Support of Teaching, Research and Dissemination of the Arts.</p><p>Site: <a href='https://piranhalab.cc'>piranhalab.cc</a></p>",
+      "images": [
+        "./img/profeticas-r.png",
+        "./img/tecnologias-cotidianas.jpeg"
       ]
     }
   },
