@@ -58,6 +58,24 @@ const VARIANTS = {
       es: { portfolio: 'PORTAFOLIO · MÚSICA ELECTROACÚSTICA' },
       en: { portfolio: 'PORTFOLIO · ELECTROACOUSTIC MUSIC' }
     }
+  },
+  // DAAD Artists-in-Berlin, Música y Sonido 2028: las tres obras del campo
+  // «three examples» van primero, en el mismo orden que en el formulario.
+  daad: {
+    suffix: '-daad',
+    select: [
+      'ciudad-monstruo.html',
+      'tea.html',
+      'rotor.html',
+      'threeStudies.html',
+      'decoding-gesture.html',
+      'synthaxis.html',
+      'altamisa.html'
+    ],
+    texts: {
+      es: { portfolio: 'PORTAFOLIO · MÚSICA Y SONIDO' },
+      en: { portfolio: 'PORTFOLIO · MUSIC & SOUND' }
+    }
   }
 };
 
@@ -768,7 +786,7 @@ async function generatePortfolio(language = 'en', variantName = 'general') {
 // Si se ejecuta directamente con parámetro de idioma
 if (import.meta.url === `file://${process.argv[1]}`) {
   const languageArg = process.argv.find(arg => arg === '--en' || arg === '--es');
-  const variantName = process.argv.includes('--musica') ? 'musica' : 'general';
+  const variantName = ['musica', 'daad'].find(v => process.argv.includes(`--${v}`)) || 'general';
 
   if (languageArg) {
     const language = languageArg === '--es' ? 'es' : 'en';
