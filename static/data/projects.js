@@ -1,6 +1,24 @@
 export const projects = [
 
   {
+    "href": "gran.html",
+    "imgSrc": "./img/gran-placa-r.png",
+    "imgAlt": "Dibujo de la placa circular de Gran, con seis perillas alrededor de la pantalla",
+    "title": "Gran",
+    "year": "2026",
+    "description": "Sintetizador granular que dibuja los granos que suenan",
+    "details": {
+      "fullDescription": "<p>Gran es un sintetizador granular que corre en una ESP32-S3, un microcontrolador que no tiene un sistema operativo como Linux, Mac o Windows. No depende de un servidor y se conecta con 5V por USB.</p><p>La pantalla es redonda y dibuja los granos que están sonando. El ángulo es la posición en la muestra. Se toca con seis perillas, para dispersión, densidad, ventana, tono, desafine y amplitud, y con dos encoders: uno recorre la muestra y el otro cambia de muestra. Los sonidos se cargan desde una microSD.</p><p>Está diseñado bajo la misma lógica que <a href='https://www.npmjs.com/package/treslib'>treslib</a>, la librería de mi tesis, y con los mismos parámetros que su granulador. De ahí hereda también una premisa, el uso de computadoras de bajo coste, en un contexto en el que no es difícil imaginar que los servidores ya no podrán sostenerse como lo hacen ahora. Me imagino un futuro de mini computadoras, parecidas a las cyberdecks, que permiten hacer conexiones locales y comunicar flujos sonoros, visuales y textuales.</p>",
+      "images": [
+        {
+          "src": "./img/gran-placa-ficha.png",
+          "caption": "Placa especulativa para una versión posterior. 2026."
+        }
+      ]
+    }
+  },
+
+  {
     "href": "minimapper.html",
     "imgSrc": "./img/minimapper-tarjeta-r.jpg",
     "imgAlt": "MiniMapper",
