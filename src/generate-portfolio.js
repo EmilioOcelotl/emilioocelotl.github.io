@@ -69,12 +69,85 @@ const VARIANTS = {
       'rotor.html',
       'threeStudies.html',
       'decoding-gesture.html',
+      'rggtrn.html',
+      'nime2023.html',
+      'minimapper.html',
+      'piranhalab.html',
+      'gran',
       'synthaxis.html',
       'altamisa.html'
     ],
+    // Las tres obras del campo «three examples», una por página y con imágenes grandes
+    // Todas las fichas van una por página con las imágenes a todo el ancho, apiladas
+    featured: ['ciudad-monstruo.html', 'tea.html', 'rotor.html', 'threeStudies.html',
+      'decoding-gesture.html', 'rggtrn.html', 'nime2023.html', 'minimapper.html',
+      'piranhalab.html', 'gran', 'synthaxis.html', 'altamisa.html'],
+    featuredMaxHeight: 330,
+    imageMaxHeight: 240,
+    sections: [
+      { from: 'ciudad-monstruo.html', label: { en: 'THREE EXAMPLES', es: 'TRES EJEMPLOS' } },
+      { from: 'threeStudies.html', label: { en: 'COMPOSING WITH OTHERS', es: 'COMPONER CON OTRAS PERSONAS' } },
+      { from: 'synthaxis.html', label: { en: 'OTHER WORK', es: 'OTRAS OBRAS' } }
+    ],
     texts: {
-      es: { portfolio: 'PORTAFOLIO · MÚSICA Y SONIDO' },
-      en: { portfolio: 'PORTFOLIO · MUSIC & SOUND' }
+      es: {
+        portfolio: 'PORTAFOLIO · MÚSICA Y SONIDO',
+        statementTitle: 'Componer con otras personas',
+        statementBody: [
+          'Piezas que otras personas ponen en marcha: intérpretes, estudiantes, lectores.',
+          'El código como partitura que tiene consecuencias cada vez que corre.',
+          'Instrumentos con fricción, publicados como software libre.',
+          'Live coding en público. Se muestran las pantallas y nadie tiene que ganar.',
+          'Interceptar la tecnología antes de que se vuelva producto.',
+          'Máquinas propias: servidores en casa, un sintetizador sin servidor.'
+        ].join('\n\n')
+      },
+      en: {
+        portfolio: 'PORTFOLIO · MUSIC & SOUND',
+        statementTitle: 'Composing with others',
+        statementBody: [
+          'Pieces that other people set in motion: performers, students, readers.',
+          'Code as a score that has consequences every time it runs.',
+          'Instruments with friction, published as free software.',
+          'Live coding in public. People show their screens and nobody has to win.',
+          'Intercepting technology before it becomes a product.',
+          'Our own machines: servers at home, a synthesiser with no server.'
+        ].join('\n\n')
+      }
+    },
+    // Entradas que no están en el sitio
+    extras: {
+      en: [{
+        href: 'gran',
+        url: null,
+        title: 'Gran',
+        year: '2026',
+        description: 'A granular synthesiser on a microcontroller, with PiranhaLab',
+        details: {
+          fullDescription: [
+            '<p>Gran is a granular synthesiser on an ESP32-S3, built with PiranhaLab. It has no operating system and no server, and runs on USB power. A round 240 × 240 screen draws the grains that are sounding: the angle is the position in the buffer.</p>',
+            '<p>It uses the same parameters as GrainEngine.js, the granular engine of treslib, the library I wrote for my thesis. After testing it with people in October 2026, it will have two modes: samples from a microSD card, or a live input. The box is built and the wiring is next.</p>',
+            '<p>The image is a speculative board for a later version.</p>'
+          ].join(''),
+          imagesAbs: [path.resolve(process.cwd(), '..', 'cv_eocelotl', 'daad', 'img', 'gran-placa.png')]
+        }
+      }]
+    },
+    // Fichas con texto o imágenes propias para el jurado de música (no tocan el sitio)
+    overrides: {
+      en: {
+        'tea.html': {
+          fullDescription: [
+            '<p>Tres Estudios Abiertos is my doctoral work in music at UNAM (2020–2026). The thesis is written in a database of notes, and the piece is a program that reads it.</p>',
+            '<p>Each chapter is a panel. The shape of the text drives a granular engine, and the words that weigh most in the chapter choose the recording: a bank in Mexico City, a marimba in Uxmal, a washing machine and a party next door, the ofrendas at the UNAM campus, a cello fragment from THREE.studies.</p>',
+            '<p>For this application there is a six-minute walk through the published edition "A walk through the database", rendered from the same instrument the website uses and mixed with a stereo reverb.</p>',
+            '<p>The software is free: <a href="https://github.com/EmilioOcelotl/tres-app">github.com/EmilioOcelotl/tres-app</a> and <a href="https://github.com/EmilioOcelotl/treslib">treslib</a>, the library shared with THREE.studies, anti and risosc.</p>'
+          ].join('')
+        },
+        'minimapper.html': {
+          append: '<p>In December 2026 MiniMapper was shown at the From Scratch sessions in Berlin.</p>'
+        }
+      }
     }
   }
 };
@@ -140,7 +213,15 @@ function createStatementPage(doc, language = 'es', texts = TEXTS[language]) {
 
   doc.rect(0, 0, pageWidth, pageHeight).fill('#ffffff');
 
-  const bodyY = pageHeight * 0.20;
+  let bodyY = pageHeight * 0.20;
+  if (texts.statementTitle) {
+    doc
+      .font(FONTS.title)
+      .fontSize(22)
+      .fillColor(COLORS.primary)
+      .text(texts.statementTitle, margin, bodyY, { width: textWidth });
+    bodyY += 50;
+  }
   doc
     .font(FONTS.body)
     .fontSize(13)
@@ -197,6 +278,9 @@ function parseToParagraphs(html) {
 
 // Devuelve hasta 2 rutas de imagen absolutas para renderizar en el PDF
 function getImagesToRender(project) {
+  if (project.details && project.details.imagesAbs) {
+    return project.details.imagesAbs.filter(imageExists).slice(0, 2);
+  }
   const images = [];
   const staticDir = path.join(process.cwd(), 'static');
 
@@ -417,7 +501,7 @@ function renderRichText(doc, paragraphs, x, y, width) {
 }
 
 // Función para renderizar un proyecto
-function renderProject(doc, project, startY, isFirst = false, language = 'es') {
+function renderProject(doc, project, startY, isFirst = false, language = 'es', opts = {}) {
   const margin = 60;
   const contentWidth = doc.page.width - margin * 2;
   let currentY = startY;
@@ -443,7 +527,9 @@ function renderProject(doc, project, startY, isFirst = false, language = 'es') {
   currentY += 16;
 
   // Título
-  const projectUrl = project.href ? `${BASE_URL}/${project.href}` : null;
+  const projectUrl = project.url !== undefined
+    ? project.url
+    : (project.href ? `${BASE_URL}/${project.href}` : null);
 
   if (projectUrl) {
     doc
@@ -505,8 +591,32 @@ function renderProject(doc, project, startY, isFirst = false, language = 'es') {
 
   // Imágenes: hasta 2 en paralelo si están disponibles
   const imagesToRender = getImagesToRender(project);
+  if (imagesToRender.length > 0 && opts.featured) {
+    // Obra destacada: cada imagen a todo el ancho, una debajo de otra
+    for (const [k, imgPath] of imagesToRender.entries()) {
+      const imgBuf = fs.readFileSync(imgPath);
+      const imgSize = doc.openImage(imgBuf);
+      let w = contentWidth;
+      let h = (imgSize.height / imgSize.width) * w;
+      const maxH = opts.maxHeight || 300;
+      if (h > maxH) { h = maxH; w = (imgSize.width / imgSize.height) * h; }
+      const avail = doc.page.height - margin - 30 - (currentY + 14);
+      if (h > avail) {
+        // Si queda espacio razonable, la imagen se ajusta; si no, pasa a la siguiente página
+        if (avail >= 150) { w = w * avail / h; h = avail; }
+        else if (k > 0) break;  // la segunda imagen no deja una página sola
+        else { doc.addPage(); currentY = 60; }
+      }
+      currentY += 14;
+      const x0 = margin + (contentWidth - w) / 2;
+      doc.image(imgBuf, x0, currentY, { width: w, height: h });
+      doc.rect(x0, currentY, w, h).lineWidth(0.4).strokeColor('#cccccc').stroke();
+      currentY += h;
+    }
+    return currentY + 30;
+  }
   if (imagesToRender.length > 0) {
-    const maxHeight = 180;
+    const maxHeight = opts.maxHeight || 180;
     const gap = 10;
     const slotWidth = imagesToRender.length === 2
       ? (contentWidth - gap) / 2
@@ -676,10 +786,18 @@ async function generatePortfolio(language = 'en', variantName = 'general') {
   if (variant.select) {
     projectsToRender = variant.select
       .map(href => {
-        const p = projects.find(q => q.href === href);
+        const extras = (variant.extras && variant.extras[language]) || [];
+        const p = projects.find(q => q.href === href) || extras.find(q => q.href === href);
         if (!p) console.warn(`⚠️  ${href}: no existe en ${language}`);
         else if (!hasText(p)) console.warn(`⚠️  ${href}: sin texto, se salta`);
-        return p;
+        const o = p && variant.overrides?.[language]?.[href];
+        if (!o) return p;
+        if (typeof o === 'string') return { ...p, details: { ...p.details, fullDescription: o } };
+        const details = { ...p.details };
+        if (o.fullDescription) details.fullDescription = o.fullDescription;
+        if (o.append) details.fullDescription = (details.fullDescription || '') + o.append;
+        if (o.imagesAbs) details.imagesAbs = o.imagesAbs;
+        return { ...p, details };
       })
       .filter(p => p && hasText(p));
   } else {
@@ -695,6 +813,29 @@ async function generatePortfolio(language = 'en', variantName = 'general') {
     const project = projectsToRender[i];
     console.log(`Procesando: ${project.title}`);
 
+    const section = variant.sections && variant.sections.find(sc => sc.from === project.href);
+    const featured = !!(variant.featured && variant.featured.includes(project.href));
+    let atTop = i === 0;
+    if ((section || featured) && i > 0) {
+      doc.addPage();
+      currentPage++;
+      currentY = 60;
+      atTop = true;
+    }
+    if (section) {
+      doc
+        .font(FONTS.body)
+        .fontSize(9)
+        .fillColor(COLORS.secondary)
+        .text(section.label[language] || section.label.en, 60, currentY, { width: contentWidth, characterSpacing: 1.5 });
+      currentY += 28;
+    }
+    if (section || featured) {
+      currentY = renderProject(doc, project, currentY, true, language,
+        { featured, maxHeight: featured ? variant.featuredMaxHeight : variant.imageMaxHeight });
+      continue;
+    }
+
     const estimatedHeight = estimateProjectHeight(doc, project, contentWidth);
 
     // currentY > 60 = no estamos ya arriba de una página recién abierta.
@@ -708,7 +849,8 @@ async function generatePortfolio(language = 'en', variantName = 'general') {
       currentY = 60;
     }
 
-    currentY = renderProject(doc, project, currentY, i === 0, language);
+    currentY = renderProject(doc, project, currentY, atTop || currentY === 60, language,
+      { maxHeight: variant.imageMaxHeight });
   }
   
   // Pie de página final
