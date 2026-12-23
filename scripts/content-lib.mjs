@@ -182,8 +182,12 @@ export function entryFromMd(text, lang) {
     im.caption && im.caption[lang] ? { src: im.src, caption: im.caption[lang] } : im.src
   );
   if (images.length) details.images = images;
-  if (fm.localVideo) details.localVideo = fm.localVideo;
-  if (fm.videoPoster) details.videoPoster = fm.videoPoster;
+  // Un video puede ser el mismo en los dos idiomas (localVideo) o uno por idioma
+  // (localVideo.es, localVideo.en); lo mismo el póster.
+  const localVideo = fm[`localVideo.${lang}`] ?? fm.localVideo;
+  const videoPoster = fm[`videoPoster.${lang}`] ?? fm.videoPoster;
+  if (localVideo) details.localVideo = localVideo;
+  if (videoPoster) details.videoPoster = videoPoster;
   if (sections.videoEmbed) details.videoEmbed = sections.videoEmbed;
   if (sections.audio) {
     details.audioSrc = sections.audio
@@ -213,8 +217,15 @@ export function mdFromEntries(es, en, { draft } = {}) {
   fm.push(`description.es: ${fmValue(es.description)}`);
   fm.push(`description.en: ${fmValue(en.description)}`);
   const d = es.details || {};
-  if (d.localVideo) fm.push(`localVideo: ${fmValue(d.localVideo)}`);
-  if (d.videoPoster) fm.push(`videoPoster: ${fmValue(d.videoPoster)}`);
+  const dEn = en.details || {};
+  for (const k of ['localVideo', 'videoPoster']) {
+    if (d[k] === dEn[k]) {
+      if (d[k]) fm.push(`${k}: ${fmValue(d[k])}`);
+    } else {
+      if (d[k]) fm.push(`${k}.es: ${fmValue(d[k])}`);
+      if (dEn[k]) fm.push(`${k}.en: ${fmValue(dEn[k])}`);
+    }
+  }
   if (draft) fm.push('draft: true');
 
   const out = ['---', ...fm, '---', ''];

@@ -36,6 +36,7 @@ description.en: "One-line summary for the grid card"
 # draft: true            # excluye la entrada del sitio sin borrar el archivo
 # localVideo: "./videos/mi-video.mp4"
 # videoPoster: "./img/poster.jpg"
+# localVideo.es / localVideo.en, videoPoster.es / videoPoster.en   # uno por idioma
 ---
 
 ::: es
