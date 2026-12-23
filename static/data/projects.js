@@ -1,6 +1,28 @@
 export const projects = [
 
   {
+    "href": "minimapper.html",
+    "imgSrc": "./img/minimapper-tarjeta-r.jpg",
+    "imgAlt": "MiniMapper",
+    "title": "MiniMapper",
+    "year": "2026",
+    "description": "Herramienta de videomapping que corre directo en el navegador",
+    "details": {
+      "fullDescription": "<p>MiniMapper es una herramienta de videomapping generativo en tiempo real. Cada superficie es un parche Bezier deformable que recibe como textura gráficos de Hydra, un sketch de p5, video, imágenes, la cámara u otra ventana de la computadora. Funciona en el navegador, sin instalar nada. Las sesiones pueden guardarse en cualquier momento.</p><p>Este proyecto surge de la fricción que implica instalar y usar software de mapping comercial. MiniMapper se fue construyendo en dos escalas: decisiones que marcaron el rumbo general de la herramienta, y rumbos específicos que se probaron con estudiantes en un laboratorio.</p><p>Entre agosto y noviembre de 2026 la usó el laboratorio durante todo el semestre, y el código pasó de 2,473 a 6,355 líneas. Casi todo salió de lo que pidieron los equipos del laboratorio. Un enlace de Giphy que no cargaba llevó a que el campo de enlace traduzca lo que da el botón de compartir. Ahora la cámara, las manos, la silueta y el micrófono dan lecturas que se usan desde el código, y el lienzo puede repartirse entre dos proyectores, con el color de cada uno ajustado por separado.</p><p>El 12 de diciembre de 2026 dimos un taller con Marianne Teixido en Surrey Quays, Londres. Fueron tres horas, sin experiencia previa y con la computadora de cada quien.</p><p>El objetivo fue acortar la distancia entre el software que opera como caja negra y los programas pequeños y personalizables: los que disminuyen las complicaciones técnicas y las curvas de aprendizaje, y dejan el foco en las decisiones creativas.</p><p>Sitio: <a href='https://minimapper.ocelotl.cc/'>minimapper.ocelotl.cc</a></p><p>Repositorio: <a href='https://github.com/EmilioOcelotl/minimapper'>github.com/EmilioOcelotl/minimapper</a></p>",
+      "images": [
+        "./img/minimapper-portada.jpg",
+        "./img/minimapper-codigo.jpg",
+        "./img/minimapper-edicion.jpg",
+        "./img/minimapper-calibracion.jpg",
+        {
+          "src": "./img/minimapper-taller-londres.jpg",
+          "caption": "Cartel del taller. Surrey Quays, Londres, diciembre de 2026."
+        }
+      ]
+    }
+  },
+
+  {
     "href": "rotor.html",
     "imgSrc": "./img/rotor-r.jpg",
     "imgAlt": "ROTOR",
@@ -16,24 +38,6 @@ export const projects = [
         }
       ],
       "videoEmbed": "<iframe style=\"border: 0; width: 100%; max-width: 700px; height: 307px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=1235466676/size=large/bgcol=333333/linkcol=00b5b2/artwork=small/tracklist=true/transparent=true/\" seamless><a href=\"https://emilioocelotl.bandcamp.com/album/rotor\">Rotor by Emilio Ocelotl</a></iframe>"
-    }
-  },
-
-  {
-    "href": "minimapper.html",
-    "imgSrc": "./img/minimapper-tarjeta-r.jpg",
-    "imgAlt": "MiniMapper",
-    "title": "MiniMapper",
-    "year": "2026",
-    "description": "Herramienta de videomapping que corre directo en el navegador",
-    "details": {
-      "fullDescription": "<p>MiniMapper es una herramienta de videomapping generativo en tiempo real. Cada superficie es un parche Bezier deformable que recibe como textura gráficos de Hydra, un sketch de p5, video, imágenes, la cámara u otra ventana de la computadora. Funciona en el navegador, sin instalar nada. Las sesiones pueden guardarse en cualquier momento.</p><p>Este proyecto surge de la fricción que implica instalar y usar software de mapping comercial. MiniMapper se fue construyendo en dos escalas: decisiones que marcaron el rumbo general de la herramienta, y rumbos específicos que se probaron con estudiantes en un laboratorio.</p><p>Entre agosto y noviembre de 2026 la usó el laboratorio durante todo el semestre, y el código pasó de 2,473 a 6,355 líneas. Casi todo salió de lo que pidieron los equipos del laboratorio. Un enlace de Giphy que no cargaba llevó a que el campo de enlace traduzca lo que da el botón de compartir. Ahora la cámara, las manos, la silueta y el micrófono dan lecturas que se usan desde el código, y el lienzo puede repartirse entre dos proyectores, con el color de cada uno ajustado por separado.</p><p>El objetivo fue acortar la distancia entre el software que opera como caja negra y los programas pequeños y personalizables: los que disminuyen las complicaciones técnicas y las curvas de aprendizaje, y dejan el foco en las decisiones creativas.</p><p>Sitio: <a href='https://minimapper.ocelotl.cc/'>minimapper.ocelotl.cc</a></p><p>Repositorio: <a href='https://github.com/EmilioOcelotl/minimapper'>github.com/EmilioOcelotl/minimapper</a></p>",
-      "images": [
-        "./img/minimapper-portada.jpg",
-        "./img/minimapper-codigo.jpg",
-        "./img/minimapper-edicion.jpg",
-        "./img/minimapper-calibracion.jpg"
-      ]
     }
   },
 

@@ -17,6 +17,8 @@ Este proyecto surge de la fricción que implica instalar y usar software de mapp
 
 Entre agosto y noviembre de 2026 la usó el laboratorio durante todo el semestre, y el código pasó de 2,473 a 6,355 líneas. Casi todo salió de lo que pidieron los equipos del laboratorio. Un enlace de Giphy que no cargaba llevó a que el campo de enlace traduzca lo que da el botón de compartir. Ahora la cámara, las manos, la silueta y el micrófono dan lecturas que se usan desde el código, y el lienzo puede repartirse entre dos proyectores, con el color de cada uno ajustado por separado.
 
+El 12 de diciembre de 2026 dimos un taller con Marianne Teixido en Surrey Quays, Londres. Fueron tres horas, sin experiencia previa y con la computadora de cada quien.
+
 El objetivo fue acortar la distancia entre el software que opera como caja negra y los programas pequeños y personalizables: los que disminuyen las complicaciones técnicas y las curvas de aprendizaje, y dejan el foco en las decisiones creativas.
 
 Sitio: [minimapper.ocelotl.cc](https://minimapper.ocelotl.cc/)
@@ -30,6 +32,8 @@ This project grew out of the friction of installing and using commercial mapping
 
 From August to November 2026 the lab used it for the whole semester, and the code went from 2,473 to 6,355 lines. Almost all of it came from what the lab's teams asked for. A Giphy link that wouldn't load led to a link field that translates whatever the share button gives you. The camera, hands, silhouette and microphone now give readings that can be used from code, and the canvas can be split across two projectors, with each one's color adjusted separately.
 
+On December 12, 2026, Marianne Teixido and I gave a workshop in Surrey Quays, London. It ran for three hours, with no previous experience needed and everyone on their own laptop.
+
 The aim was to close the distance between software that operates as a black box and small, customizable programs: the ones that cut down on technical complications and learning curves, and keep the focus on creative decisions.
 
 Site: [minimapper.ocelotl.cc](https://minimapper.ocelotl.cc/)
@@ -41,3 +45,4 @@ minimapper-portada.jpg
 minimapper-codigo.jpg
 minimapper-edicion.jpg
 minimapper-calibracion.jpg
+minimapper-taller-londres.jpg | es: Cartel del taller. Surrey Quays, Londres, diciembre de 2026. | en: Workshop poster. Surrey Quays, London, December 2026.

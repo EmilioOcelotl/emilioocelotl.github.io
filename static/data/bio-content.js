@@ -38,6 +38,7 @@ export const bioContent = {
       ],
       teaching: "Docencia",
       teachingList: [
+        "MiniMapper: videomapping en el navegador. Taller con Marianne Teixido. Surrey Quays, Londres. 12 de diciembre de 2026.",
         "Diseño de experiencias interdisciplinarias e interactivas. Tecnológico de Monterrey. Docente. 2025.",
         { name: "Código Creativo, Narrativa Sonora, Ética de la Tecnología y Tecnología e Iluminación", body: "CENTRO. CDMX. Docente. 2019-2026." },
         "Oferta Curricular Interdisciplinaria. CENART. CDMX. Docente. 2023-II y 2024-II.",
@@ -96,6 +97,7 @@ export const bioContent = {
       ],
       teaching: "Teaching",
       teachingList: [
+        "MiniMapper: projection mapping in the browser. Workshop with Marianne Teixido. Surrey Quays, London. December 12, 2026.",
         "Design of interdisciplinary and interactive experiences. Tecnológico de Monterrey. Professor. 2025.",
         { name: "Creative Code, Sound Narrative, Technology Ethics and Technology and Lighting", body: "CENTRO. CDMX. Professor. 2019-2026." },
         "Interdisciplinary Curriculum Offer. CENART. CDMX. Professor. 2023-II and 2024-II.",

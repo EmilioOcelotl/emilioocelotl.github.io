@@ -1,6 +1,28 @@
 export const projects_en = [
 
   {
+    "href": "minimapper.html",
+    "imgSrc": "./img/minimapper-tarjeta-r.jpg",
+    "imgAlt": "MiniMapper",
+    "title": "MiniMapper",
+    "year": "2026",
+    "description": "A projection mapping tool that runs directly in the browser",
+    "details": {
+      "fullDescription": "<p>MiniMapper is a tool for real-time generative videomapping. Each surface is a deformable Bezier patch that takes its texture from Hydra graphics, a p5 sketch, video, images, the camera, or another window on the computer. It runs in the browser, with nothing to install. Sessions can be saved at any time.</p><p>This project grew out of the friction of installing and using commercial mapping software. MiniMapper was built on two scales: decisions that set the overall direction of the tool, and specific directions that were tested with students in a lab.</p><p>From August to November 2026 the lab used it for the whole semester, and the code went from 2,473 to 6,355 lines. Almost all of it came from what the lab's teams asked for. A Giphy link that wouldn't load led to a link field that translates whatever the share button gives you. The camera, hands, silhouette and microphone now give readings that can be used from code, and the canvas can be split across two projectors, with each one's color adjusted separately.</p><p>On December 12, 2026, Marianne Teixido and I gave a workshop in Surrey Quays, London. It ran for three hours, with no previous experience needed and everyone on their own laptop.</p><p>The aim was to close the distance between software that operates as a black box and small, customizable programs: the ones that cut down on technical complications and learning curves, and keep the focus on creative decisions.</p><p>Site: <a href='https://minimapper.ocelotl.cc/'>minimapper.ocelotl.cc</a></p><p>Repository: <a href='https://github.com/EmilioOcelotl/minimapper'>github.com/EmilioOcelotl/minimapper</a></p>",
+      "images": [
+        "./img/minimapper-portada.jpg",
+        "./img/minimapper-codigo.jpg",
+        "./img/minimapper-edicion.jpg",
+        "./img/minimapper-calibracion.jpg",
+        {
+          "src": "./img/minimapper-taller-londres.jpg",
+          "caption": "Workshop poster. Surrey Quays, London, December 2026."
+        }
+      ]
+    }
+  },
+
+  {
     "href": "rotor.html",
     "imgSrc": "./img/rotor-r.jpg",
     "imgAlt": "ROTOR",
@@ -16,24 +38,6 @@ export const projects_en = [
         }
       ],
       "videoEmbed": "<iframe style=\"border: 0; width: 100%; max-width: 700px; height: 307px;\" src=\"https://bandcamp.com/EmbeddedPlayer/album=1235466676/size=large/bgcol=333333/linkcol=00b5b2/artwork=small/tracklist=true/transparent=true/\" seamless><a href=\"https://emilioocelotl.bandcamp.com/album/rotor\">Rotor by Emilio Ocelotl</a></iframe>"
-    }
-  },
-
-  {
-    "href": "minimapper.html",
-    "imgSrc": "./img/minimapper-tarjeta-r.jpg",
-    "imgAlt": "MiniMapper",
-    "title": "MiniMapper",
-    "year": "2026",
-    "description": "A projection mapping tool that runs directly in the browser",
-    "details": {
-      "fullDescription": "<p>MiniMapper is a tool for real-time generative videomapping. Each surface is a deformable Bezier patch that takes its texture from Hydra graphics, a p5 sketch, video, images, the camera, or another window on the computer. It runs in the browser, with nothing to install. Sessions can be saved at any time.</p><p>This project grew out of the friction of installing and using commercial mapping software. MiniMapper was built on two scales: decisions that set the overall direction of the tool, and specific directions that were tested with students in a lab.</p><p>From August to November 2026 the lab used it for the whole semester, and the code went from 2,473 to 6,355 lines. Almost all of it came from what the lab's teams asked for. A Giphy link that wouldn't load led to a link field that translates whatever the share button gives you. The camera, hands, silhouette and microphone now give readings that can be used from code, and the canvas can be split across two projectors, with each one's color adjusted separately.</p><p>The aim was to close the distance between software that operates as a black box and small, customizable programs: the ones that cut down on technical complications and learning curves, and keep the focus on creative decisions.</p><p>Site: <a href='https://minimapper.ocelotl.cc/'>minimapper.ocelotl.cc</a></p><p>Repository: <a href='https://github.com/EmilioOcelotl/minimapper'>github.com/EmilioOcelotl/minimapper</a></p>",
-      "images": [
-        "./img/minimapper-portada.jpg",
-        "./img/minimapper-codigo.jpg",
-        "./img/minimapper-edicion.jpg",
-        "./img/minimapper-calibracion.jpg"
-      ]
     }
   },
 
