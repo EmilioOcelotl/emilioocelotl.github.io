@@ -71,20 +71,21 @@ function loadContactPage() {
     const contactTitle = currentLanguage === 'es' ? 'Contacto' : 'Contact';
     const backButtonText = currentLanguage === 'es' ? 'VOLVER' : 'BACK';
 
-    const uxNote = currentLanguage === 'es' ? 'portafolio UX' : 'UX portfolio';
+    const emailLabel = currentLanguage === 'es' ? 'Correo' : 'Email';
+    const uxLabel = currentLanguage === 'es' ? 'Portafolio UX' : 'UX portfolio';
 
     mainContent.innerHTML = `
       <div class="project-details">
           <section id="contact">
               <h2>${contactTitle}</h2>
               <ul class="contact-links">
-                  <li><a href="mailto:emilio.ocelotl@gmail.com">emilio.ocelotl@gmail.com</a></li>
-                  <li><a href="https://github.com/EmilioOcelotl">github.com/EmilioOcelotl</a></li>
-                  <li><a href="https://emilioocelotl.bandcamp.com/">emilioocelotl.bandcamp.com</a></li>
-                  <li><a href="https://www.instagram.com/emilioocelotl/">instagram.com/emilioocelotl</a></li>
-                  <li><a rel="me" href="https://social.toplap.org/@ocelotl">@ocelotl@social.toplap.org</a></li>
-                  <li><a href="https://www.linkedin.com/in/emilioocelotl/">linkedin.com/in/emilioocelotl</a></li>
-                  <li><a href="https://emilio.ocelotl.cc/" target="_blank" rel="noopener">emilio.ocelotl.cc</a><span class="contact-note">${uxNote}</span></li>
+                  <li><span class="contact-label">${emailLabel}</span><a href="mailto:emilio@ocelotl.cc">emilio@ocelotl.cc</a></li>
+                  <li class="contact-group"><span class="contact-label">Bandcamp</span><a href="https://emilioocelotl.bandcamp.com/">emilioocelotl</a></li>
+                  <li><span class="contact-label">Instagram</span><a href="https://www.instagram.com/emilioocelotl/">@emilioocelotl</a></li>
+                  <li><span class="contact-label">Mastodon</span><a rel="me" href="https://social.toplap.org/@ocelotl">@ocelotl@social.toplap.org</a></li>
+                  <li><span class="contact-label">GitHub</span><a href="https://github.com/EmilioOcelotl">EmilioOcelotl</a></li>
+                  <li><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/emilioocelotl/">emilioocelotl</a></li>
+                  <li class="contact-group"><span class="contact-label">${uxLabel}</span><a href="https://emilio.ocelotl.cc/" target="_blank" rel="noopener">emilio.ocelotl.cc</a></li>
               </ul>
           </section>
           <div class="button-wrapper">

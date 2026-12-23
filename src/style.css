@@ -251,26 +251,43 @@ nav .nav-icon {
   }
 
   .contact-links li {
-    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    padding: 8px 0;
   }
 
-  .contact-note {
-    font-family: 'Inconsolata', monospace;
-    font-size: 13px;
-    color: var(--color-text-mid);
-    margin-left: 14px;
+  .contact-links .contact-group {
+    margin-top: 24px;
+  }
+
+  .contact-label {
+    flex: 0 0 9em;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.6);
+  }
+
+  @media screen and (max-width: 600px) {
+    .contact-label {
+      flex-basis: 100%;
+      font-size: 14px;
+    }
   }
 
   #contact a {
     font-family: 'Inconsolata', monospace;
     font-size: 17px;
     color: var(--color-text);
-    text-decoration: none;
-    transition: color 0.3s ease;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.3);
+    text-underline-offset: 4px;
+    transition: color 0.3s ease, text-decoration-color 0.3s ease;
   }
 
-  #contact a:hover {
-    color: #fff;
+  #contact a:hover,
+  #contact a:focus-visible {
+    color: var(--accent-color);
+    text-decoration-color: currentColor;
   }
 
 a {
